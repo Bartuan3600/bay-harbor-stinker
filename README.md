@@ -1,6 +1,14 @@
 # bay-harbor-stinker
 Ein Bounce-Remix fürs macOS-Terminal mit Systemsounds und Sprachausgabe.
 
+## Die Tafel lügt nicht
+
+[MP3 öffnen oder herunterladen](die-tafel-luegt-nicht.mp3). Den Befehl komplett ins Mac-Terminal kopieren.
+
+```bash
+d=$(mktemp -d) && curl -fsSL https://raw.githubusercontent.com/Bartuan3600/bay-harbor-stinker/76056bf2240eab14de312457a76d5425ed7409c9/die-tafel-luegt-nicht.mp3 -o "$d/die-tafel-luegt-nicht.mp3" && /usr/bin/afplay "$d/die-tafel-luegt-nicht.mp3"
+```
+
 ## Bay Harbor Melodie-Mix
 
 [MP3 öffnen oder herunterladen](bay-harbor-melody-mix.mp3). Neue Synth-Hook, gleicher Text. Den ganzen Befehl ins Mac-Terminal kopieren und Enter drücken.
