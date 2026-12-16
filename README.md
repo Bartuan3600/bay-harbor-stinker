@@ -1,6 +1,14 @@
 # bay-harbor-stinker
 Ein Bounce-Remix fürs macOS-Terminal mit Systemsounds und Sprachausgabe.
 
+## Bay Harbor Melodie-Mix
+
+[MP3 öffnen oder herunterladen](bay-harbor-melody-mix.mp3). Neue Synth-Hook, gleicher Text. Den ganzen Befehl ins Mac-Terminal kopieren und Enter drücken.
+
+```bash
+d=$(mktemp -d) && curl -fsSL https://raw.githubusercontent.com/Bartuan3600/bay-harbor-stinker/2938e9c64f13bd890d5bfd54c76f03eb98f70273/bay-harbor-melody-mix.mp3 -o "$d/bay-harbor-melody-mix.mp3" && /usr/bin/afplay "$d/bay-harbor-melody-mix.mp3"
+```
+
 ## Gummibär-Bounce
 
 [MP3 öffnen oder herunterladen](gummibaer-bounce.mp3). Zum Abspielen den ganzen Befehl ins Mac-Terminal kopieren. Kein GitHub-Login nötig.
